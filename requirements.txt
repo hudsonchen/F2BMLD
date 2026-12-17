@@ -1,0 +1,4 @@
+# Tested with Python 3.10. Install a CUDA build of torch for batched training.
+-r requirements-figures.txt
+gymnasium==1.2.0
+torch==2.6.0
